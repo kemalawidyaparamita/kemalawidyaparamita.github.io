@@ -1,117 +1,153 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kemala Widya Paramita, S.Hum., M.M. | Executive Assistant & Board Secretary</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<title>Kemala Widya Paramita, S.Hum., M.M. — Executive Assistant & Board Secretary</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--sage:#7A9A7E;--sage-light:#E8EFE6;--teal:#1F5C5A;--teal-dark:#123F3E;--cream:#FDF9F1;--gold:#C9A86A;--ink:#1E2A26;--muted:#6B7A72;--card:#FFFFFF;--line:#E6DDC9}
-body{font-family:'Plus Jakarta Sans',sans-serif;background:#F5F0E1;background-image:radial-gradient(#D9CFAF 1px,transparent 1px);background-size:22px 22px;color:var(--ink)}
-a{color:inherit;text-decoration:none}
-.topbar{background:var(--teal-dark);color:#fff;padding:10px 0;font-size:13px}
-.topbar-inner{max-width:1180px;margin:auto;padding:0 20px;display:flex;justify-content:space-between}
-.container{max-width:1180px;margin:auto;padding:22px 20px 40px}
-.hero{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;gap:20px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.06);position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;background:radial-gradient(circle,rgba(122,154,126,.25),transparent 70%);border-radius:50%}
-.avatar{width:112px;height:112px;border-radius:50%;object-fit:cover;border:4px solid #fff;outline:3px solid var(--sage);flex-shrink:0;z-index:1}
-.hero h1{font-family:Fraunces,serif;font-size:32px;line-height:1.05;letter-spacing:-.5px}
-.hero h1 span{display:block;font-size:15px;font-family:'Plus Jakarta Sans';font-weight:700;color:var(--teal);letter-spacing:2px;margin-top:6px}
-.hero p{color:var(--muted);margin:10px 0 14px;line-height:1.6;max-width:640px}
-.btns{display:flex;gap:10px;flex-wrap:wrap}
-.btn{padding:11px 16px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--teal)}
-.btn-dark{background:var(--teal);color:#fff}
-.btn-light{background:#fff;color:var(--teal)}
-.btn-gold{background:var(--gold);border-color:var(--gold);color:#fff}
-.badge{position:absolute;right:20px;top:18px;background:var(--sage-light);color:var(--teal-dark);padding:8px 12px;border-radius:999px;font-size:12px;font-weight:800}
-.grid{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:18px;margin-top:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
-.card h2{font-size:15px;letter-spacing:1.2px;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
-.card h3{font-size:16px;margin:14px 0 6px}
-.card p,.card li{font-size:14px;line-height:1.65;color:#3E4A44}
-ul{padding-left:18px}
-.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
-.stat{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
-.stat b{font-size:22px;display:block;color:var(--teal-dark)}
-.stat span{font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);font-weight:700}
-.timeline{border-left:3px solid var(--sage-light);padding-left:14px}
-.job{margin-bottom:16px;position:relative}
-.job:before{content:"";width:11px;height:11px;background:var(--sage);border-radius:50%;position:absolute;left:-22px;top:5px;border:2px solid #fff}
-.job small{color:var(--gold);font-weight:800;letter-spacing:.6px;font-size:11px;text-transform:uppercase}
-.job b{display:block;margin:3px 0}
-.job span{font-size:13px;color:var(--muted)}
-.edu{background:#F6F9F2;border:1px solid #DCE8D8;border-radius:14px;padding:14px;margin-bottom:12px}
-.edu b{color:var(--teal-dark)}
-.edu small{display:block;color:var(--muted);margin:2px 0 6px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tag{background:var(--sage-light);color:var(--teal-dark);padding:7px 10px;border-radius:999px;font-size:12px;font-weight:700}
-.quote{background:var(--teal);color:#fff;border-radius:16px;padding:18px;margin-top:14px}
-.quote b{font-family:Fraunces,serif;font-size:20px;line-height:1.3;display:block}
-.quote p{color:#DDE8E0 !important;margin-top:8px}
-.project{border:1px solid var(--line);border-radius:14px;padding:13px;margin-bottom:10px}
-.project b{color:var(--teal-dark)}
-.footer{margin-top:18px;background:var(--teal-dark);color:#fff;border-radius:18px;padding:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px}
-.footer a{font-weight:700;text-decoration:underline}
-@media(max-width:900px){.grid{grid-template-columns:1fr}.hero{flex-direction:column;text-align:center}.hero p{margin:10px auto 14px}.btns{justify-content:center}.badge{position:static}.hero h1{font-size:28px}}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--water:#1B4D4A;--wood:#7A9A7E;--paper:#FFFFFF;--ink:#2B2B2B}
+body{font-family:Georgia,serif;background:#EDE8E1;background-image:radial-gradient(#D8D0C5 1.5px, transparent 1.5px);background-size:22px 22px;color:var(--ink);padding:20px}
+.topbar{max-width:1100px;margin:auto;background:var(--water);color:white;border-radius:16px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.topbar b{font-size:18px;letter-spacing:.3px}
+.topbar span{font-family:Arial,sans-serif;font-size:12px;opacity:.85}
+.topbar .pill{background:#ffffff22;padding:7px 12px;border-radius:20px;font-family:Arial,sans-serif;font-size:12px}
+.dashboard{max-width:1100px;margin:16px auto;display:grid;grid-template-columns:1.2fr 1.5fr 1.1fr;gap:14px}
+.card{background:var(--paper);border-radius:16px;padding:18px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.card h3{font-size:13px;font-family:Arial,sans-serif;letter-spacing:1px;color:var(--water);margin-bottom:10px}
+.card p,.card li{font-size:14px;line-height:1.6;color:#444}
+.card ul{padding-left:18px;margin-top:6px}
+.card li{margin-bottom:8px}
+.polaroid{background:white;padding:10px 10px 14px;transform:rotate(-1.5deg);box-shadow:0 6px 18px rgba(0,0,0,.12);text-align:center}
+.polaroid img{width:100%;height:180px;object-fit:cover;border-radius:6px;background:#eee}
+.polaroid small{font-family:Arial,sans-serif;font-size:11px;color:#777}
+.hero{background:var(--water);color:white}
+.hero h1{font-size:28px;line-height:1.2}
+.hero h1 i{color:#F0D9A8;font-weight:normal}
+.hero p{color:#E8EDEB;font-size:14px;margin-top:10px}
+.btn{display:inline-block;margin-top:14px;background:#F0D9A8;color:#1B4D4A;padding:10px 16px;border-radius:20px;font-family:Arial,sans-serif;font-weight:bold;font-size:13px;text-decoration:none;margin-right:8px}
+.sticky{background:#FFF6C8;transform:rotate(1deg)}
+.timeline-item{border-left:3px solid var(--wood);padding-left:12px;margin-bottom:16px}
+.timeline-item span{font-family:Arial,sans-serif;font-size:11px;color:var(--wood);font-weight:bold}
+.timeline-item b{font-size:14px}
+.timeline-item p{font-size:13px;color:#555}
+.project{border:1px solid #EEE0C8;padding:12px;border-radius:12px;margin-bottom:10px}
+.tag{display:inline-block;background:#EFF3EF;color:var(--water);padding:4px 9px;border-radius:12px;font-size:11px;font-family:Arial,sans-serif;margin:2px}
+.focus{text-align:center;background:#1B4D4A;color:white}
+.focus .timer{font-size:42px;font-weight:bold}
+.focus small{font-family:Arial,sans-serif;opacity:.8}
+.footer{max-width:1100px;margin:10px auto;text-align:center;font-family:Arial,sans-serif;font-size:11px;color:#999}
+@media (max-width:700px){body{padding:10px}.dashboard{grid-template-columns:1fr !important}.hero h1{font-size:24px}.polaroid{transform:rotate(0deg)}}
 </style>
 </head>
 <body>
-<div class="topbar"><div class="topbar-inner"><span>KEMALA WIDYA PARAMITA, S.Hum., M.M.</span><span>EN / ID • Depok, Indonesia</span></div></div>
-<div class="container">
-<header class="hero">
-<img class="avatar" src="foto-kemala.jpg" alt="Kemala Widya Paramita">
-<div>
-<h1>Kemala Widya Paramita<span>EXECUTIVE ASSISTANT & BOARD SECRETARY</span></h1>
-<p>Detail-driven executive support specialist with <b>15+ years experience</b> • Upstream Oil & Gas & C-Suite Governance. 9+ years di ConocoPhillips & Medco E&P Natuna, dan 3 tahun mendampingi CEO, COO & CFO.</p>
-<div class="btns">
-<a class="btn btn-dark" href="#">⬇ Download CV (PDF)</a>
-<a class="btn btn-light" href="https://www.linkedin.com/in/kemalawidyaparamita/" target="_blank">in LinkedIn</a>
-<a class="btn btn-gold" href="mailto:kemala_widya@live.com">✉ Email Me</a>
+
+<div class="topbar">
+  <div><b>KEMALA WIDYA PARAMITA, S.Hum., M.M.</b><br><span>Executive Assistant | Board Secretary | Corporate Administration Professional — Depok, Indonesia</span></div>
+  <div class="pill">● Available for Full-Time Corporate Commitment</div>
 </div>
+
+<div class="dashboard">
+  <!-- LEFT -->
+  <div>
+    <div class="card polaroid">
+      <img src="foto-kemala.jpg" alt="Kemala Widya Paramita">
+      <br><small>Kemala Widya Paramita, S.Hum., M.M.<br>“Protect the executive's time. Keep every record audit-ready.”</small>
+    </div>
+    <div class="card sticky" style="margin-top:14px;">
+      <h3>📌 PROFESSIONAL SUMMARY</h3>
+      <p>Executive Assistant and Board Secretary with 15+ years of experience in C-level executive support, corporate governance, and records management, including 9+ years in regulated upstream oil and gas (ConocoPhillips Indonesia and Medco E&P Natuna). Proven track record of orchestrating 40+ monthly executive meetings for C-level leaders and Commissioners, maintaining 100% offshore training compliance over 4 consecutive years, leading 3-phase site offboarding logistics for nearly 300 personnel, and coordinating nationwide distribution for 1,000 grant books.</p>
+    </div>
+    <div class="card" style="margin-top:14px;">
+      <h3>✦ VERIFIED TRACK RECORD</h3>
+      <p><b>15+</b> Years Experience<br><b>40+</b> Monthly Executive Meetings<br><b>100%</b> Training Compliance — 4 Years<br><b>~300</b> Personnel Offboarding<br><b>1,000</b> Grant Books Distributed</p>
+    </div>
+    <div class="card" style="margin-top:14px;">
+      <h3>🎓 EDUCATION</h3>
+      <p><b>Master of Management (M.M.), Digital Talent Management</b> — Telkom University, Bandung | GPA: 3.17 / 4.00 | 2022 – 2025<br>Thesis & Publication: “The Effect of Workload and Physical Facility Infrastructure on the Performance of Security Personnel” (PLS-SEM), published in Indonesian Journal of Business Analytics (Dec 2025).<br><br>
+      <b>Bachelor of Humanities (S.Hum.), Library and Information Science</b> — Universitas Indonesia (UI), Depok | GPA: 3.08 / 4.00 | 2004 – 2009</p>
+    </div>
+  </div>
+
+  <!-- MIDDLE -->
+  <div>
+    <div class="card hero">
+      <h3 style="color:#F0D9A8;">HELLO, I'M KEMALA</h3>
+      <h1>Executive Assistant & Board Secretary, <i>with 15+ years of C-level support.</i></h1>
+      <p>15+ years in C-level executive support, corporate governance, and records management — including 9+ years in regulated upstream oil and gas.</p>
+      <a class="btn" href="CV_Kemala_Widya_Paramita_Harvard_ATS.pdf">⬇ Download CV (PDF)</a>
+      <a class="btn" style="background:white;" href="https://linkedin.com/in/kemalawidyaparamita">LinkedIn →</a>
+      <a class="btn" style="background:white;" href="mailto:kemala_widya@live.com">✉ Email Me</a>
+    </div>
+
+    <div class="card" style="margin-top:14px;">
+      <h3>📋 PROFESSIONAL EXPERIENCE</h3>
+
+      <div class="timeline-item"><span>JUN 2023 — APR 2026 • DEPOK, INDONESIA</span><br><b>Project Liaison & Independent Researcher</b><br><span style="color:#555;">Independent (Career Break — Caregiving & Professional Development)</span>
+      <ul>
+        <li>Coordinated nationwide logistics as central liaison for the “Adikku Sayang” Book Grant Program (Down Syndrome Indonesia & NTD Publishing), verifying directories and demand allocations to distribute 1,000 grant books to school and community libraries across Indonesia via JNE.</li>
+        <li>Completed a Master of Management (Digital Talent Management) while managing full-time caregiving, publishing quantitative PLS-SEM research in the Indonesian Journal of Business Analytics (Dec 2025) and co-authoring 3 published anthology books (2025–2026).</li>
+      </ul></div>
+
+      <div class="timeline-item"><span>JUL 2020 — JUN 2023 • JAKARTA, INDONESIA</span><br><b>Secretary to the Board of Directors</b><br><span style="color:#555;">PT Metaforsa Mulia Internasional (formerly Medco Energi Mining Internasional)</span>
+      <ul>
+        <li>Orchestrated 40+ monthly meetings (weekly, monthly, management-only, all-hands, and external sessions) and domestic/international travel for 3 C-level executives (CEO, COO, CFO) and the Board of Commissioners via Microsoft Outlook, maintaining zero scheduling conflicts.</li>
+        <li>Served as PIC for the 3-phase employee offboarding during the closure of the PT Duta Tambang Rekayasa mining site (Nunukan), coordinating demobilization for nearly 300 personnel across 3 departure waves (~3 boats/day plus airport ground transfers) for safe, on-schedule execution.</li>
+        <li>Reconciled up to 40 monthly corporate credit card transactions supporting C-level and Commissioner operational needs through the Total Expense Report (TER) system, maintaining 100% audit compliance.</li>
+        <li>Managed logistics across 10+ external vendors (venues, hotels, restaurants, travel, catering, and corporate partners) for executive and team events, ensuring seamless delivery within budget.</li>
+        <li>Compiled operational data into Excel-based dashboards, graphs, and tables alongside Board agendas and Minutes of Meeting, accelerating executive decision-making and maintaining governance-compliant filing for confidential correspondence.</li>
+      </ul></div>
+
+      <div class="timeline-item"><span>DEC 2013 — JUL 2020 • JAKARTA, INDONESIA</span><br><b>Well Operations Offshore Support</b><br><span style="color:#555;">Medco E&P Natuna Ltd. (formerly ConocoPhillips Indonesia)</span>
+      <ul>
+        <li>Tracked offshore drilling competency and offshore HSE certifications for ~30 Drilling Engineers and Well Intervention personnel (2016–2020) in collaboration with HR, achieving zero lapses in compliance over 4 consecutive years.</li>
+        <li>Verified non-role-specific offshore requirements and processed dispensation approvals for additional offshore-bound personnel, ensuring uninterrupted operational readiness under strict HSE regulations.</li>
+        <li>Administered offshore crew change schedules and Operational Flight documentation, guaranteeing 100% adherence to company timing and regulatory safety standards.</li>
+        <li>Maintained department-wide physical and digital Well Operations records using the Electronic Document Management System (EDMS), streamlining document retrieval across HR, IT, Finance, and Operations while reconciling departmental corporate card spending via TER.</li>
+      </ul></div>
+
+      <div class="timeline-item"><span>FEB 2011 — DEC 2013 • JAKARTA, INDONESIA</span><br><b>Business Librarian and Document Management, IT Department</b><br><span style="color:#555;">ConocoPhillips Indonesia</span>
+      <ul>
+        <li>Coordinated directly with the Central Library in Houston on technical and business book acquisitions, supporting company-wide departments and up to 100 active technical users with timely research materials.</li>
+        <li>Enforced corporate records retention schedules across physical and digital media and executed deliverables for the company-wide Record Organization compliance campaign, achieving 100% audit readiness across administrative, legal, and financial filing targets.</li>
+      </ul></div>
+
+      <div class="timeline-item"><span>MAY 2009 — FEB 2011 • TANGERANG SELATAN, INDONESIA</span><br><b>Library Assistant</b><br><span style="color:#555;">Global Jaya International School (IB Continuum School)</span>
+      <ul>
+        <li>Delivered information literacy and storytelling sessions for 2 preschool/kindergarten classes (~30 students total) and supervised ~5 secondary students daily in Creativity, Activity, Service (CAS) library programs.</li>
+        <li>Maintained daily library operations and digital catalog systems, partnering with faculty to integrate library resources into IB Continuum curricula.</li>
+      </ul></div>
+
+      <div class="timeline-item"><span>AUG 2007 — MAY 2009 • DEPOK, INDONESIA</span><br><b>Solo Librarian and Media Information Staff</b><br><span style="color:#555;">MaPPI FHUI, Universitas Indonesia</span>
+      <ul>
+        <li>Built the institution's Online Public Access Catalogue (OPAC) from scratch and catalogued legal texts, court rulings, and regulations, significantly improving research discoverability for legal practitioners.</li>
+        <li>Directed manuscript review, editing, and distribution as Managing Editor of Teropong (institutional journal), expanding knowledge-sharing networks across 20+ partner NGOs, universities, and law libraries.</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div>
+    <div class="card">
+      <h3>🌿 LEADERSHIP & COMMUNITY SERVICE</h3>
+      <div class="project"><b>Universitas Indonesia Community Service Program (2026 – Present)</b><p>Partnered with FHUI and FIB UI faculty to assess and design a basic cataloging and circulation system for ~6,000 manually managed books at Lapas Perempuan Kelas IIA Tangerang.</p></div>
+      <div class="project"><b>Toastmasters International — MedcoEnergi Chapter, District D87 (2020 – 2021)</b><p>Served as Sergeant-At-Arms, managing meeting logistics, venue readiness, and club assets.</p></div>
+    </div>
+
+    <div class="card" style="margin-top:14px;">
+      <h3>🛠 SKILLS, CERTIFICATIONS & LANGUAGES</h3>
+      <span class="tag">Microsoft 365</span><span class="tag">Excel Dashboards</span><span class="tag">Outlook</span><span class="tag">Word</span><span class="tag">PowerPoint</span><span class="tag">Teams</span><span class="tag">Zoom</span><span class="tag">Google Workspace</span><span class="tag">EDMS</span><span class="tag">TER</span><span class="tag">BPMS</span><span class="tag">OPAC</span><span class="tag">PLS-SEM</span>
+      <p style="margin-top:10px;"><b>Certifications:</b> Data Literacy & Data Visualization (32 hours, FIB UI x KOICA x Pai Chai University, Sep 2026) | English Proficiency Test (EPrT): Score 527 / 677 (CEFR B1, valid until Jun 2027).<br><br><b>Languages:</b> Bahasa Indonesia (Native) | English (Intermediate, CEFR B1).</p>
+    </div>
+
+    <div class="card focus" style="margin-top:14px;">
+      <h3 style="color:#F0D9A8;">⏱ FOCUS — WORK RHYTHM</h3>
+      <div class="timer">25 : 00</div>
+      <small>25 minutes focus, 5 minutes to breathe.<br>The rhythm that got my thesis done.</small>
+    </div>
+  </div>
 </div>
-<div class="badge">● Open to Opportunity</div>
-</header>
-<div class="grid">
-<section class="card">
-<h2>📋 Core Executive Strengths</h2>
-<h3>Zero-Lapse Compliance</h3><p>100% training & HSE certification tracking accuracy (2016–2020).</p>
-<h3>C-Suite & VP Support</h3><p>Board meetings, MoM, executive travel, & confidential governance.</p>
-<h3>Systems & Reporting</h3><p>EDMS, TER expense reconciliation, & Excel executive dashboards.</p>
-<h3>Immediate Readiness</h3><p>M.M. completed; ready for full-time corporate commitment.</p>
-<div class="quote"><b>Protect the executive's time. Keep every record audit-ready.</b><p>— Zero learning curve in Wells Ops —</p></div>
-<h2 style="margin-top:18px">🎓 Education & What I Gained</h2>
-<div class="edu"><b>M.M. Digital Talent Management</b><small>Telkom University • 2022 – 2025</small><p>Thesis terbit di <b>Indonesian Journal of Business Analytics (Des 2025)</b>, Copernicus-indexed. Mengasah data analysis & evidence-based reporting, mengubah survey data jadi management insights dengan PLS-SEM.</p></div>
-<div class="edu"><b>S.Hum. Library & Information Science</b><small>Universitas Indonesia • 2004 – 2009</small><p>Thesis: <i>Gambaran Perpustakaan dalam Cerita Harry Potter</i>. Membangun OPAC, Managing Editor Teropong, dan fondasi kuat di textual analysis, documentation & research.</p></div>
-<p><b>Certifications:</b> Data Literacy & Visualization — UI × KOICA (32 hrs, Sep 2026) • EPrT 527 / 677 (CEFR B1, valid Jun 2027)</p>
-</section>
-<section class="card">
-<h2>📊 Verified Career Track Record</h2>
-<div class="stats"><div class="stat"><b>15+</b><span>Years Exp</span></div><div class="stat"><b>9+</b><span>Yrs O&G</span></div><div class="stat"><b>0</b><span>Audit Lapses</span></div></div>
-<div class="timeline">
-<div class="job"><small>Jul 2020 – Jun 2023 • Jakarta</small><b>Secretary to Board of Directors</b><span>PT Metaforsa Mulia Internasional (ex-Medco Energi Mining)</span><p>Supported CEO, COO & CFO: calendars, domestic/international travel, & Board meetings (agendas, decks, MoM). Excel charts/tables, TER reconciliation.</p></div>
-<div class="job"><small>Dec 2013 – Jul 2020 • Upstream O&G</small><b>Well Operations Offshore Support</b><span>Medco E&P Natuna Ltd. (formerly ConocoPhillips Indonesia)</span><p>Department Record Coordinator: EDMS to audit standards. Training Administrator (2016–2020) zero lapses. Crew Change & Operational Flight.</p></div>
-<div class="job"><small>Feb 2011 – Dec 2013 • IT & Records</small><b>Business Librarian & Document Management</b><span>ConocoPhillips Indonesia</span><p>Retention schedules, audit-ready filing, & book acquisitions with Houston Central Library.</p></div>
-<div class="job"><small>Aug 2007 – Feb 2011 • Early Career</small><b>Library Assistant & Solo Legal Librarian</b><span>GlobalJaya International School (IB) & MaPPI FHUI</span><p>Built OPAC catalog database, managed Teropong journal, & delivered IB information literacy.</p></div>
-<div class="job"><small>Jun 2023 – Apr 2026 • Professional Development</small><b>Full-Time Family Caregiver & Graduate Studies</b><span>Independent • Depok</span><p>Completed M.M. while managing full-time caregiving. Thesis published Dec 2025.</p></div>
-</div>
-</section>
-<section class="card">
-<h2>🧭 Systems & Core Skills</h2>
-<div class="tags"><span class="tag">EDMS</span><span class="tag">TER</span><span class="tag">Excel Dashboards</span><span class="tag">Board Meetings</span><span class="tag">MoM</span><span class="tag">Crew Change</span><span class="tag">HSE</span><span class="tag">Document Control</span><span class="tag">Audit Readiness</span><span class="tag">OPAC</span><span class="tag">Microsoft 365</span><span class="tag">Confidential Governance</span></div>
-<h2 style="margin-top:18px">📚 Projects & Publications</h2>
-<div class="project"><b>Published Thesis (PLS-SEM) — Dec 2025</b><p>“The Effect of Workload and Physical Facility Infrastructure on the Performance of Security Personnel” — Indonesian Journal of Business Analytics.</p></div>
-<div class="project"><b>“Adikku Sayang” Book Grant</b><p>National library liaison (Down Syndrome Indonesia × NTD Publishing × JNE), verifying contacts, demand & nationwide shipping.</p></div>
-<div class="project"><b>UI Community Service</b><p>Library system optimization team with FHUI & FIB UI at Lapas Perempuan Kelas IIA Tangerang; co-author of 3 published anthology books.</p></div>
-<h2>🎙 Quick Interview Brief</h2>
-<p><b>60s Pitch:</b> 15+ years in executive & corporate admin — including 9+ years in ConocoPhillips & Medco Well Operations (EDMS, TER, Crew Change, HSE) plus 3 years as Secretary to the BOD. I bring C-level maturity with zero learning curve in upstream Wells Ops.</p>
-<p style="margin-top:10px"><b>Why Kemala:</b> C-level maturity + audit-ready records + evidence-based reporting.</p>
-</section>
-</div>
-<footer class="footer">
-<span>© 2026 Kemala Widya Paramita, S.Hum., M.M. • Depok, Indonesia</span>
-<span><a href="#">Download CV</a> • <a href="https://www.linkedin.com/in/kemalawidyaparamita/" target="_blank">LinkedIn</a> • <a href="#">Published Paper</a> • <a href="#">Reflective Blog</a></span>
-</footer>
-</div>
+
+<div class="footer">© 2026 Kemala Widya Paramita, S.Hum., M.M. • Depok, Indonesia • Synced with CV_Kemala_Widya_Paramita_Harvard_ATS</div>
 </body>
 </html>
