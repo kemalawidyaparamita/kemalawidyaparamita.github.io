@@ -373,4 +373,833 @@
   }
 
   .sticky-note {
-    border: 2.5px solid var
+    border: 2.5px solid var(--border);
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 3px 3px 0 var(--border);
+    font-size: 12px;
+    line-height: 1.45;
+    position: relative;
+  }
+
+  .sn-yellow { background: var(--sticky-yellow); transform: rotate(-1.5deg); }
+  .sn-peach { background: var(--sticky-peach); transform: rotate(1.3deg); }
+
+  .sticky-note b {
+    font-family: 'Space Grotesk', sans-serif;
+    display: block;
+    margin-bottom: 4px;
+    font-size: 12.5px;
+  }
+
+  /* POLAROID PHOTO STRIP */
+  .polaroid-strip {
+    display: grid;
+    grid-template-columns: 1.25fr 0.85fr;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .polaroid-card {
+    background: #fff;
+    border: 2.5px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 8px 10px 8px;
+    box-shadow: 3px 3px 0 var(--border);
+    text-align: center;
+  }
+
+  .polaroid-card.tilt-left { transform: rotate(-1.8deg); }
+
+  .polaroid-card img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    background: var(--water-soft);
+    display: block;
+  }
+
+  .polaroid-caption {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    font-weight: 700;
+    margin-top: 6px;
+    color: var(--ink);
+  }
+
+  .bazi-mini-card {
+    background: var(--water-deep);
+    color: #fff;
+    border: 2.5px solid var(--border);
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 3px 3px 0 var(--border);
+    transform: rotate(1.5deg);
+    font-size: 11.5px;
+    line-height: 1.45;
+  }
+
+  .bazi-mini-card .dm-big {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #F6D28B;
+    margin-bottom: 3px;
+  }
+
+  /* METRIC TILES */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .kpi-box {
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 4px;
+    text-align: center;
+  }
+
+  .kpi-box .num {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  .kpi-box .lbl {
+    font-size: 9.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-top: 3px;
+    color: var(--ink);
+  }
+
+  .kpi-1 { background: var(--wood-soft); }
+  .kpi-2 { background: var(--water-soft); }
+  .kpi-3 { background: var(--amber-soft); }
+  .kpi-4 { background: var(--sticky-yellow); }
+
+  /* CAREER TIMELINE */
+  .exp-item {
+    border-left: 3.5px solid var(--water-deep);
+    padding: 6px 10px 6px 11px;
+    margin-bottom: 10px;
+    background: #fff;
+    border-radius: 0 8px 8px 0;
+    border-top: 1px solid #E3DDD2;
+    border-right: 1px solid #E3DDD2;
+    border-bottom: 1px solid #E3DDD2;
+  }
+
+  .exp-item.wood-accent {
+    border-left-color: var(--wood-forest);
+  }
+
+  .exp-period {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--water-deep);
+  }
+
+  .exp-role {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 1px 0;
+  }
+
+  .exp-org {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--wood-forest);
+    margin-bottom: 4px;
+  }
+
+  .exp-bullets {
+    padding-left: 15px;
+    font-size: 12px;
+    line-height: 1.45;
+    color: #333;
+  }
+
+  .exp-bullets li {
+    margin-bottom: 2px;
+  }
+
+  /* CALENDAR WIDGET */
+  .mini-cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 3px;
+    text-align: center;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    margin-bottom: 10px;
+  }
+
+  .cal-day-hdr {
+    font-weight: 700;
+    color: var(--amber-warm);
+    font-size: 10px;
+    padding-bottom: 3px;
+  }
+
+  .cal-cell {
+    padding: 4px 2px;
+    border-radius: 6px;
+    font-weight: 600;
+  }
+
+  .cal-muted { color: #AAA296; }
+  .cal-today {
+    background: var(--water-soft);
+    border: 1.5px solid var(--water-deep);
+    font-weight: 700;
+  }
+  .cal-interview {
+    background: var(--amber-warm);
+    color: var(--ink);
+    border: 1.5px solid var(--border);
+    font-weight: 700;
+  }
+
+  .agenda-pill {
+    background: var(--amber-soft);
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 9px;
+    font-size: 11.5px;
+    margin-bottom: 6px;
+  }
+
+  /* MANTRA CARD */
+  .mantra-card {
+    background: var(--wood-sage);
+    border: 2.5px solid var(--border);
+    border-radius: 16px;
+    padding: 16px 14px;
+    box-shadow: 4px 4px 0 var(--border);
+    text-align: center;
+  }
+
+  .mantra-icon {
+    width: 38px;
+    height: 38px;
+    margin: 0 auto 8px auto;
+    border-radius: 50%;
+    background: var(--card-bg);
+    border: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  .mantra-quote {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.3;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .mantra-sub {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--water-deep);
+  }
+
+  /* PROJECTS CARD */
+  .project-row {
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 9px 10px;
+    background: #fff;
+    margin-bottom: 8px;
+  }
+
+  .project-row-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 3px;
+  }
+
+  .project-title {
+    font-weight: 700;
+    font-size: 12.5px;
+    color: var(--water-deep);
+  }
+
+  .badge-tag {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+    border: 1.5px solid var(--border);
+    background: var(--wood-soft);
+    white-space: nowrap;
+  }
+
+  .project-desc {
+    font-size: 11.8px;
+    line-height: 1.45;
+    color: #3B423F;
+  }
+
+  /* FOKUS FM POMODORO WIDGET */
+  .fokus-box {
+    background: var(--water-deep);
+    color: #fff;
+    text-align: center;
+    padding: 14px;
+  }
+
+  .fokus-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 1px;
+    color: #B8DAD7;
+    margin-bottom: 4px;
+  }
+
+  .fokus-timer {
+    background: var(--card-bg);
+    color: var(--ink);
+    border: 2.5px solid var(--border);
+    border-radius: 12px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 34px;
+    font-weight: 700;
+    padding: 6px 10px;
+    margin-bottom: 10px;
+    box-shadow: inset 2px 2px 0 rgba(0,0,0,0.08);
+  }
+
+  .fokus-modes {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+
+  .mode-btn {
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1.5px solid var(--border);
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    background: var(--card-bg);
+    color: var(--ink);
+  }
+
+  .mode-btn.active {
+    background: var(--wood-sage);
+  }
+
+  .fokus-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .ctrl-circle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid var(--border);
+    background: var(--amber-warm);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 2px 0 var(--border);
+  }
+
+  .ctrl-circle.secondary {
+    background: var(--card-bg);
+  }
+
+  /* SKILL TAGS */
+  .tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .skill-chip {
+    background: var(--water-soft);
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--water-deep);
+  }
+
+  .skill-chip.wood {
+    background: var(--wood-soft);
+    color: var(--ink);
+  }
+
+  /* INTERVIEW TALKING POINTS TABS */
+  .tab-bar {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+
+  .tab-btn {
+    padding: 4px 9px;
+    border: 1.5px solid var(--border);
+    border-radius: 7px;
+    background: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .tab-btn.active {
+    background: var(--water-deep);
+    color: #fff;
+  }
+
+  .tab-panel {
+    display: none;
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .tab-panel.active {
+    display: block;
+  }
+
+  /* MODAL FOR FULL BAZI CHART */
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 30, 28, 0.55);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .modal-card {
+    background: var(--card-bg);
+    border: 3px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 6px 6px 0 var(--border);
+    max-width: 620px;
+    width: 100%;
+    max-height: 88vh;
+    overflow-y: auto;
+  }
+
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 10px 0;
+  }
+
+  .pillar-box {
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    padding: 8px;
+    text-align: center;
+    background: #fff;
+  }
+
+  .pillar-box.day-master {
+    background: var(--wood-soft);
+    border-color: var(--water-deep);
+  }
+
+  /* BOTTOM DOCK BAR */
+  .os-dock {
+    max-width: 760px;
+    margin: 18px auto 6px auto;
+    background: rgba(252, 249, 243, 0.92);
+    border: 2.5px solid var(--border);
+    border-radius: 18px;
+    padding: 8px 14px;
+    box-shadow: 4px 4px 0 var(--border);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .dock-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border: 2px solid var(--border);
+    border-radius: 11px;
+    background: #fff;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 2px 2px 0 var(--border);
+    cursor: pointer;
+    transition: transform 0.12s ease;
+  }
+
+  .dock-item:hover {
+    transform: translateY(-3px);
+    background: var(--water-soft);
+  }
+
+  .footer-note {
+    text-align: center;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+
+  /* RESPONSIVE BREAKPOINTS */
+  @media (max-width: 1100px) {
+    .desktop-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  @media (max-width: 680px) {
+    body { padding: 10px; }
+    .desktop-grid { grid-template-columns: 1fr; }
+    .polaroid-strip { grid-template-columns: 1fr; }
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .sticky-row { grid-template-columns: 1fr; }
+    .pillars-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+  <!-- TOP RETRO OS MENU BAR -->
+  <header class="os-menubar">
+    <div class="os-left">
+      <span class="os-badge-date" id="liveDate">Selasa, 1 Desember 2026</span>
+      <span class="os-clock" id="liveClock">09:00</span>
+      <span class="os-greeting" id="greetingText">KEMALA WIDYA PARAMITA, S.HUM., M.M.</span>
+    </div>
+    <div class="os-right">
+      <button class="bazi-pill" onclick="openBaziModal()">🌿 BaZi: Yi Wood (乙辰) • Water &amp; Wood Palette</button>
+      <button class="lang-toggle" id="langBtn" onclick="toggleLanguage()">🌐 EN / ID</button>
+    </div>
+  </header>
+
+  <!-- MAIN 4-COLUMN DASHBOARD -->
+  <main class="desktop-grid">
+
+    <!-- COLUMN 1: EXECUTIVE PROFILE CLIPBOARD + CORE STRENGTHS + STICKY NOTES -->
+    <section class="col">
+      <div class="widget">
+        <div class="shelf-scene">
+          <div class="shelf-item shelf-lamp" title="Calm Focus"></div>
+          <div class="shelf-books" title="Library &amp; Information Science + M.M.">
+            <div class="book-v"></div>
+            <div class="book-v"></div>
+            <div class="book-v"></div>
+          </div>
+          <div class="shelf-item shelf-radio">EDMS•TER</div>
+          <div class="shelf-item shelf-plant" title="Yi Wood Element"></div>
+        </div>
+        <div class="shelf-plank"></div>
+        <div class="clipboard-clip"></div>
+        <div class="widget-body" style="padding-top: 12px;">
+          <div class="hero-title" data-en="Executive Assistant &amp; Board Secretary" data-id="Executive Assistant &amp; Sekretaris BOD">Executive Assistant &amp; Board Secretary</div>
+          <div class="hero-subtitle">15+ Years Experience • Upstream Oil &amp; Gas &amp; C-Suite Governance</div>
+          <p class="hero-desc" data-en="Detail-driven executive support specialist with 9+ years in upstream Oil &amp; Gas (ConocoPhillips &amp; Medco E&amp;P Natuna) and 3 years supporting the CEO, COO, and CFO. Combining Library &amp; Information Science precision with a Master of Management (Digital Talent Management)."
+             data-id="Profesional dukungan eksekutif dengan 15+ tahun pengalaman, termasuk 9+ tahun di industri hulu migas (ConocoPhillips &amp; Medco E&amp;P Natuna) dan 3 tahun sebagai Sekretaris BOD (CEO, COO, CFO). Memadukan ketelitian Ilmu Perpustakaan UI dengan Magister Manajemen Telkom University.">
+            Detail-driven executive support specialist with 9+ years in upstream Oil &amp; Gas (ConocoPhillips &amp; Medco E&amp;P Natuna) and 3 years supporting the CEO, COO, and CFO. Combining Library &amp; Information Science precision with a Master of Management (Digital Talent Management).
+          </p>
+
+          <div class="cta-group">
+            <a class="btn-retro btn-water" href="CV_Kemala_Widya_Paramita.pdf" download>⬇ Download CV (PDF)</a>
+            <a class="btn-retro btn-wood" href="https://linkedin.com/in/kemalawidyaparamita" target="_blank" rel="noopener">in LinkedIn</a>
+            <a class="btn-retro btn-amber" href="mailto:kemala_widya@live.com">✉ Email Me</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Value Checklist -->
+      <div class="widget">
+        <div class="widget-header wh-wood">
+          <span>📋 CORE EXECUTIVE STRENGTHS</span>
+          <div class="widget-dots"><span class="dot"></span><span class="dot"></span></div>
+        </div>
+        <div class="widget-body">
+          <label class="checklist-item">
+            <input type="checkbox" checked onchange="this.parentElement.classList.toggle('done')">
+            <span><b>Zero-Lapse Compliance:</b> 100% training &amp; HSE certification tracking accuracy (2016–2020).</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" checked onchange="this.parentElement.classList.toggle('done')">
+            <span><b>C-Suite &amp; VP Support:</b> Board meetings, MoM, executive travel, &amp; confidential governance.</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" checked onchange="this.parentElement.classList.toggle('done')">
+            <span><b>Systems &amp; Reporting:</b> EDMS, TER expense reconciliation, &amp; Excel executive dashboards.</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" onchange="this.parentElement.classList.toggle('done')">
+            <span><b>Immediate Readiness:</b> M.M. completed; ready for full-time corporate commitment.</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Two Tilted Sticky Notes -->
+      <div class="sticky-row">
+        <div class="sticky-note sn-yellow">
+          <b>💧 YI WOOD PRINCIPLE</b>
+          Flexible like willow, rooted in data. Steady execution under fast-changing rig &amp; executive schedules.
+        </div>
+        <div class="sticky-note sn-peach">
+          <b>📌 INTERVIEW NOTE</b>
+          Depok, West Java<br>
+          📞 +62 813-8027-3332<br>
+          EPrT 527 (CEFR B1) • Available Immediately
+        </div>
+      </div>
+    </section>
+
+    <!-- COLUMN 2: POLAROID + KPI TRACK RECORD + CAREER TIMELINE -->
+    <section class="col">
+      <div class="polaroid-strip">
+        <div class="polaroid-card tilt-left">
+          <img src="foto-kemala.jpg" alt="Kemala Widya Paramita" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23DCEBE9%22/><text x=%2250%25%22 y=%2246%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2214%22 font-weight=%22bold%22 fill=%22%23154745%22>KEMALA WIDYA PARAMITA</text><text x=%2250%25%22 y=%2260%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2211%22 fill=%22%233E6B48%22>Upload foto-kemala.jpg</text></svg>'">
+          <div class="polaroid-caption">KEMALA • S.Hum. (UI), M.M. (Tel-U)</div>
+        </div>
+        <div class="bazi-mini-card">
+          <div class="dm-big">乙木 Yi Wood</div>
+          <div><b>Born:</b> 17 Apr 1985 • 09:00 WIB</div>
+          <div><b>Chart Balance:</b> Spring Wood in Dragon Month (Chen)</div>
+          <div style="margin-top:6px; padding-top:6px; border-top:1px dashed #6FA8A3; color:#DCEBE9;">
+            <b>Favorable Colors:</b> Deep Teal (Water) &amp; Sage Green (Wood) for clarity, calm authority &amp; flow.
+          </div>
+        </div>
+      </div>
+
+      <!-- Track Record KPI Card -->
+      <div class="widget">
+        <div class="widget-header wh-water">
+          <span>📊 VERIFIED CAREER TRACK RECORD</span>
+          <span style="font-size:11px; opacity:0.9;">2007 — 2026</span>
+        </div>
+        <div class="widget-body">
+          <div class="kpi-grid">
+            <div class="kpi-box kpi-1">
+              <div class="num">15+</div>
+              <div class="lbl">Years Exp</div>
+            </div>
+            <div class="kpi-box kpi-2">
+              <div class="num">9+</div>
+              <div class="lbl">Yrs O&amp;G</div>
+            </div>
+            <div class="kpi-box kpi-3">
+              <div class="num">0</div>
+              <div class="lbl">Audit Lapses</div>
+            </div>
+            <div class="kpi-box kpi-4">
+              <div class="num">1,000</div>
+              <div class="lbl">Books Liaison</div>
+            </div>
+          </div>
+
+          <!-- Experience Timeline -->
+          <div class="exp-item">
+            <div class="exp-period">JUL 2020 – JUN 2023 • JAKARTA</div>
+            <div class="exp-role">Secretary to Board of Directors</div>
+            <div class="exp-org">PT Metaforsa Mulia Internasional (ex-Medco Energi Mining)</div>
+            <ul class="exp-bullets">
+              <li>Supported CEO, COO &amp; CFO: executive calendars, domestic/international travel, &amp; Board meetings (agendas, decks, MoM).</li>
+              <li>Compiled operational data into Excel charts/tables; reconciled corporate card expenses via TER.</li>
+              <li>PIC for 3-phase employee offboarding during Nunukan mine closure with zero confidentiality leaks.</li>
+            </ul>
+          </div>
+
+          <div class="exp-item wood-accent">
+            <div class="exp-period">DEC 2013 – JUL 2020 • UPSTREAM O&amp;G</div>
+            <div class="exp-role">Well Operations Offshore Support</div>
+            <div class="exp-org">Medco E&amp;P Natuna Ltd. (formerly ConocoPhillips Indonesia)</div>
+            <ul class="exp-bullets">
+              <li><b>Department Record Coordinator:</b> Maintained physical &amp; digital Well Ops records in EDMS to audit standards.</li>
+              <li><b>Training Administrator (2016–2020):</b> Tracked offshore drilling competency &amp; HSE certifications with zero lapses; verified offshore requirements &amp; dispensation approvals.</li>
+              <li><b>Crew Change &amp; Admin:</b> Managed offshore Operational Flight schedules, TER reconciliation, &amp; cross-dept support.</li>
+              <li><b>COVID-19 Quarantine Control (2020):</b> Managed Well Ops personnel quarantine, special work permits, travel clearances, &amp; health protocols to keep offshore operations running smoothly.</li>
+            </ul>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-period">FEB 2011 – DEC 2013 • IT &amp; RECORDS</div>
+            <div class="exp-role">Business Librarian &amp; Document Management</div>
+            <div class="exp-org">ConocoPhillips Indonesia</div>
+            <ul class="exp-bullets">
+              <li>Managed corporate retention schedules, audit-ready filing systems, &amp; book acquisitions with Houston Central Library.</li>
+            </ul>
+          </div>
+
+          <div class="exp-item wood-accent" style="margin-bottom:0;">
+            <div class="exp-period">AUG 2007 – FEB 2011 • EARLY CAREER</div>
+            <div class="exp-role">Library Assistant &amp; Solo Legal Librarian</div>
+            <div class="exp-org">Global Jaya International School (IB) &amp; MaPPI FHUI</div>
+            <ul class="exp-bullets">
+              <li>Built OPAC catalog database, managed Teropong legal journal distribution, &amp; delivered IB information literacy.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLUMN 3: CALENDAR + MANTRA CARD + KEY PROJECTS -->
+    <section class="col">
+      <div class="widget">
+        <div class="widget-header wh-amber">
+          <span>🗓 DECEMBER 2026</span>
+          <div class="widget-dots"><span class="dot"></span><span class="dot"></span></div>
+        </div>
+        <div class="widget-body">
+          <div class="mini-cal-grid">
+            <div class="cal-day-hdr">MIN</div>
+            <div class="cal-day-hdr">SEN</div>
+            <div class="cal-day-hdr">SEL</div>
+            <div class="cal-day-hdr">RAB</div>
+            <div class="cal-day-hdr">KAM</div>
+            <div class="cal-day-hdr">JUM</div>
+            <div class="cal-day-hdr">SAB</div>
+
+            <div class="cal-cell cal-muted">29</div>
+            <div class="cal-cell cal-muted">30</div>
+            <div class="cal-cell cal-today" title="Today">1</div>
+            <div class="cal-cell cal-interview" title="Interview Day">2</div>
+            <div class="cal-cell">3</div>
+            <div class="cal-cell">4</div>
+            <div class="cal-cell">5</div>
+
+            <div class="cal-cell">6</div>
+            <div class="cal-cell">7</div>
+            <div class="cal-cell">8</div>
+            <div class="cal-cell">9</div>
+            <div class="cal-cell">10</div>
+            <div class="cal-cell">11</div>
+            <div class="cal-cell">12</div>
+
+            <div class="cal-cell">13</div>
+            <div class="cal-cell">14</div>
+            <div class="cal-cell">15</div>
+            <div class="cal-cell">16</div>
+            <div class="cal-cell">17</div>
+            <div class="cal-cell">18</div>
+            <div class="cal-cell">19</div>
+          </div>
+
+          <div class="agenda-pill">
+            <b>🎓 Education &amp; Credentials:</b><br>
+            • <b>M.M. Digital Talent Management</b> — Telkom Univ. (GPA 3.17)<br>
+            • <b>S.Hum. Library &amp; Info Science</b> — Univ. Indonesia (GPA 3.08)<br>
+            • <b>Data Literacy &amp; Visualization</b> — UI × KOICA (32 hrs, Sept 2026)<br>
+            • <b>EPrT Score:</b> 527 / 677 (CEFR B1, valid Jun 2027)
+          </div>
+        </div>
+      </div>
+
+      <!-- Sage Green Mantra Card -->
+      <div class="mantra-card">
+        <div class="mantra-icon">🧭</div>
+        <div class="mantra-quote">
+          PROTECT THE EXECUTIVE'S TIME. KEEP EVERY RECORD AUDIT-READY.
+        </div>
+        <div class="mantra-sub">— ZERO LEARNING CURVE IN WELLS OPS —</div>
+      </div>
+
+      <!-- Projects & Community Impact Card -->
+      <div class="widget">
+        <div class="widget-header wh-cream">
+          <span>📚 PROJECTS &amp; PUBLICATIONS</span>
+          <span class="badge-tag">2023–2026</span>
+        </div>
+        <div class="widget-body">
+          <div class="project-row">
+            <div class="project-row-top">
+              <span class="project-title">"Adikku Sayang" Book Grant</span>
+              <span class="badge-tag">1,000 Books</span>
+            </div>
+            <p class="project-desc">National library liaison (Down Syndrome Indonesia × NTD Publishing × JNE), verifying contacts, demand &amp; nationwide shipping.</p>
+          </div>
+
+          <div class="project-row">
+            <div class="project-row-top">
+              <span class="project-title">Published Thesis (PLS-SEM)</span>
+              <span class="badge-tag">Dec 2025</span>
+            </div>
+            <p class="project-desc"><i>"The Effect of Workload and Physical Facility Infrastructure on the Performance of Security Personnel"</i> — Indonesian Journal of Business Analytics.</p>
+          </div>
+
+          <div class="project-row" style="margin-bottom:0;">
+            <div class="project-row-top">
+              <span class="project-title">UI Community Service &amp; Books</span>
+              <span class="badge-tag">6,000 Vol.</span>
+            </div>
+            <p class="project-desc">Library system optimization team with FHUI &amp; FIB UI at Lapas Perempuan Kelas IIA Tangerang; co-author of 3 published anthology books.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLUMN 4: FOKUS FM POMODORO + INTERVIEW BRIEF + TECH SKILLS -->
+    <section class="col">
+      <div class="widget">
+        <div class="widget-header wh-forest">
+          <span>⏱ FOKUS FM — WORK RHYTHM</span>
+          <div class="widget-dots"><span class="dot"></span></div>
+        </div>
+        <div class="fokus-box">
+          <div class="fokus-label" id="timerModeLabel">WAKTU FOKUS • DEEP WORK</div>
+          <div class="fokus-timer" id="timerDisplay">25:00</div>
+          <div class="fokus-modes">
+            <button class="mode-btn active" onclick="setTimerMode(25, 'WAKTU FOKUS • DEEP WORK', this)">fokus</button>
+            <button class="mode-btn" onclick="setTimerMode(5, 'REHAT SINGKAT • BREATHE', this)">rehat</button>
+            <button class="mode-btn" onclick="setTimerMode(15, 'REHAT LAMA • RESET', this)">rehat lama</button>
+          </div>
+          <div class="fokus-controls">
+            <button class="ctrl-circle secondary" onclick="resetTimer()" title="Reset">↺</button>
+            <button class="ctrl-circle" id="playPauseBtn" onclick="toggleTimer()" title="Start / Pause">▶</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Interview Pitch Switcher -->
+      <div class="widget">
+        <div class="widget-
