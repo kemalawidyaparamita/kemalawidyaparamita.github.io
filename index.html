@@ -6,181 +6,183 @@
 <title>Kemala Widya Paramita, S.Hum., M.M. — Executive Assistant & Board Secretary</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Georgia,serif;background:#EDE8E1;color:#2B2B2B;padding:20px;line-height:1.6}
-.wrap{max-width:860px;margin:auto}
-.header{background:#1B4D4A;color:white;border-radius:16px;padding:28px;text-align:center}
-.header h1{font-size:28px;line-height:1.2}
-.header p{font-family:Arial,sans-serif;font-size:13px;opacity:.9;margin-top:8px}
-.header a{color:#F0D9A8;text-decoration:none}
-.photo{width:170px;height:170px;object-fit:cover;object-position:top;border-radius:50%;border:4px solid white;margin-bottom:12px;background:white}
-.card{background:white;border-radius:16px;padding:22px;margin-top:14px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
-.card h2{font-family:Arial,sans-serif;font-size:13px;letter-spacing:1px;color:#1B4D4A;border-bottom:2px solid #E8E8E8;padding-bottom:8px;margin-bottom:12px}
-.card h3{font-size:16px;margin-top:16px}
-.card h3 span{float:right;font-family:Arial,sans-serif;font-size:12px;color:#7A9A7E}
-.card .company{font-family:Arial,sans-serif;font-size:13px;color:#777;margin-bottom:8px}
-.card p,.card li{font-size:14px;color:#444}
-.card ul{padding-left:20px;margin-top:6px}
-.card li{margin-bottom:7px}
-.btn{display:inline-block;margin:14px 6px 0;background:#F0D9A8;color:#1B4D4A;padding:10px 18px;border-radius:20px;font-family:Arial,sans-serif;font-weight:bold;font-size:13px;text-decoration:none}
-.btn2{background:white;color:#1B4D4A}
-.tag{display:inline-block;background:#EFF3EF;color:#1B4D4A;padding:4px 10px;border-radius:12px;font-size:12px;font-family:Arial,sans-serif;margin:2px}
-.footer{text-align:center;font-family:Arial,sans-serif;font-size:11px;color:#999;margin:16px}
-@media(max-width:600px){body{padding:10px}.header h1{font-size:22px}.card h3 span{float:none;display:block;margin-top:4px}}
+body{font-family:Georgia,serif;background:#EDE8E1;background-image:radial-gradient(#D8D0C5 1.5px, transparent 1.5px);background-size:22px 22px;color:#2B2B2B;padding:20px;line-height:1.6}
+.topbar{max-width:1150px;margin:auto;background:#1B4D4A;color:white;border-radius:16px;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.topbar b{font-size:17px;letter-spacing:.3px}
+.topbar span{font-family:Arial,sans-serif;font-size:12px;opacity:.85}
+.pill{background:#ffffff22;padding:7px 12px;border-radius:20px;font-family:Arial,sans-serif;font-size:12px}
+.dashboard{max-width:1150px;margin:16px auto;display:grid;grid-template-columns:1.15fr 1.5fr 1.1fr;gap:14px;align-items:start}
+.card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.card h3{font-size:13px;font-family:Arial,sans-serif;letter-spacing:1px;color:#1B4D4A;margin-bottom:10px}
+.card p,.card li{font-size:14px;line-height:1.6;color:#444}
+.card ul{padding-left:18px;margin-top:6px}
+.card li{margin-bottom:8px}
+.hero{background:#1B4D4A;color:white}
+.hero h1{font-size:27px;line-height:1.2}
+.hero h1 i{color:#F0D9A8;font-weight:normal}
+.hero p{color:#E8EDEB;font-size:14px;margin-top:10px}
+.btn{display:inline-block;margin-top:14px;background:#F0D9A8;color:#1B4D4A;padding:10px 16px;border-radius:20px;font-family:Arial,sans-serif;font-weight:bold;font-size:13px;text-decoration:none;margin-right:8px}
+.polaroid{background:white;padding:10px 10px 14px;transform:rotate(-1.5deg);box-shadow:0 6px 18px rgba(0,0,0,.12);text-align:center}
+.polaroid img{width:100%;height:auto;max-height:340px;object-fit:contain;border-radius:6px;background:white;object-position:top}
+.polaroid small{font-family:Arial,sans-serif;font-size:11px;color:#777}
+.sticky{background:#FFF6C8;transform:rotate(1deg)}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;text-align:center;margin-top:10px}
+.stats b{font-size:20px;color:#1B4D4A;display:block}
+.stats span{font-family:Arial,sans-serif;font-size:10px;color:#777}
+.timeline-item{border-left:3px solid #7A9A7E;padding-left:12px;margin-bottom:16px}
+.timeline-item span{font-family:Arial,sans-serif;font-size:11px;color:#7A9A7E;font-weight:bold}
+.timeline-item b{font-size:14px}
+.project{border:1px solid #EEE0C8;padding:12px;border-radius:12px;margin-bottom:10px}
+.tag{display:inline-block;background:#EFF3EF;color:#1B4D4A;padding:4px 9px;border-radius:12px;font-size:11px;font-family:Arial,sans-serif;margin:2px}
+.focus{text-align:center;background:#1B4D4A;color:white}
+.focus .timer{font-size:42px;font-weight:bold}
+.focus small{font-family:Arial,sans-serif;opacity:.8}
+.footer{max-width:1150px;margin:10px auto;text-align:center;font-family:Arial,sans-serif;font-size:11px;color:#999}
+@media(max-width:750px){body{padding:10px}.dashboard{grid-template-columns:1fr!important}.hero h1{font-size:24px}.polaroid{transform:rotate(0)}.stats{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<div class="header">
-<img class="photo" src="foto-kemala.jpg" alt="Kemala Widya Paramita">
-<h1>KEMALA WIDYA PARAMITA, S.Hum., M.M.</h1>
-<p>Executive Assistant | Board Secretary | Corporate Administration Professional<br>
-Depok, West Java, Indonesia | +62 813-8027-3332<br>
-<a href="mailto:kemala_widya@live.com">kemala_widya@live.com</a> | <a href="https://linkedin.com/in/kemalawidyaparamita">linkedin.com/in/kemalawidyaparamita</a></p>
-<a class="btn" href="CV_Kemala_Widya_Paramita_ATS_Updated-v3.pdf">⬇ Download CV (PDF)</a>
-<a class="btn btn2" href="https://linkedin.com/in/kemalawidyaparamita">LinkedIn →</a>
+<div class="topbar">
+<div><b>KEMALA WIDYA PARAMITA, S.Hum., M.M.</b><br><span>Executive Assistant | Board Secretary | Corporate Administration Professional — Depok, Indonesia</span></div>
+<div class="pill">● Available for Full-Time Corporate Commitment</div>
 </div>
 
-<div class="card">
-<h2>PROFESSIONAL SUMMARY</h2>
+<div class="dashboard">
+<!-- LEFT -->
+<div>
+<div class="card polaroid">
+<img src="foto-kemala.jpg" alt="Kemala Widya Paramita">
+<br><small>Kemala Widya Paramita, S.Hum., M.M.<br>Depok, West Java, Indonesia</small>
+</div>
+
+<div class="card sticky" style="margin-top:14px;">
+<h3>📌 PROFESSIONAL SUMMARY</h3>
 <p>Executive Assistant and Board Secretary with more than 15 years of experience in executive support, corporate administration, and document and records management. Spent three years as Secretary to the Board of Directors, supporting the CEO, COO, and CFO of PT Metaforsa Mulia Internasional, and more than nine years in upstream oil and gas (ConocoPhillips Indonesia and Medco E&P Natuna), working within HSE and document-control standards.</p>
 <p style="margin-top:10px;">Experienced in executive calendar and travel management, Board meeting coordination and minutes, confidential correspondence, Excel-based executive reporting, expense reconciliation, and coordination with internal and external stakeholders. Holds a Master of Management and a Bachelor of Humanities in Library and Information Science, which add records-management, research, and writing strengths to a disciplined administrative background.</p>
 </div>
 
-<div class="card">
-<h2>CAREER HIGHLIGHTS</h2>
-<ul>
-<li><b>C-level support:</b> Three years as Secretary to the Board of Directors for the CEO, COO, and CFO, covering recurring Board meetings, minutes, domestic and international travel, and confidential correspondence.</li>
-<li><b>Regulated industry experience:</b> More than nine years at ConocoPhillips Indonesia and Medco E&P Natuna, working to corporate HSE standards and document-control requirements.</li>
-<li><b>Record accuracy:</b> Tracked certification and training compliance for Well Operations personnel from 2016 to 2020 with zero lapses in record-keeping.</li>
-<li><b>Nationwide coordination:</b> Served as central liaison for the distribution of 1,000 grant books to school and community libraries across Indonesia (“Adikku Sayang” program, with JNE).</li>
-<li><b>Research and writing:</b> Master’s research using PLS-SEM published in the Indonesian Journal of Business Analytics (December 2025); co-author of three published anthology books (2025–2026).</li>
-<li><b>Library systems:</b> Built an Online Public Access Catalogue (OPAC) and ran a legal research library as a solo librarian; served as Managing Editor of an institutional journal.</li>
-</ul>
+<div class="card" style="margin-top:14px;">
+<h3>✦ VERIFIED CAREER TRACK RECORD</h3>
+<div class="stats">
+<div><b>15+</b><span>YEARS EXP</span></div>
+<div><b>9+</b><span>YRS OIL & GAS</span></div>
+<div><b>0</b><span>AUDIT LAPSES</span></div>
+<div><b>1,000</b><span>BOOKS LIAISON</span></div>
+</div>
 </div>
 
-<div class="card">
-<h2>CORE COMPETENCIES</h2>
-<p><b>Executive Support:</b> Executive Calendar Management, Domestic and International Travel Arrangements, Board and Executive Meeting Coordination, Agendas and Meeting Materials, Minutes of Meeting, Executive Correspondence, Vendor Liaison (venue, catering, technical equipment), Stakeholder Coordination</p>
-<p style="margin-top:10px;"><b>Document and Records Management:</b> Document Control, Records Retention, Physical and Electronic Filing, Confidential Document Handling, Audit Readiness, Library Cataloguing and OPAC</p>
-<p style="margin-top:10px;"><b>Administration and Reporting:</b> Excel-based Executive Reporting (Graphs and Tables), Data Compilation, Expense and Corporate Card Administration, Training and Certification Tracking, Crew Change Administration, General Affairs and Office Administration</p>
-<p style="margin-top:10px;"><b>Professional Strengths:</b> Time Management and Prioritization, Attention to Detail, Integrity and Discretion, Clear Communication across Organizational Levels, Research and Writing</p>
+<div class="card" style="margin-top:14px;">
+<h3>🎓 EDUCATION</h3>
+<p><b>Master of Management (M.M.), Digital Talent Management</b> — Telkom University, Bandung | GPA: 3.17 / 4.00 | 2022 – 2025<br>Thesis & Publication: “The Effect of Workload and Physical Facility Infrastructure on the Performance of Security Personnel” (PLS-SEM), published in Indonesian Journal of Business Analytics (Dec 2025).</p>
+<p style="margin-top:10px;"><b>Bachelor of Humanities (S.Hum.), Library and Information Science</b> — Universitas Indonesia (UI), Depok | GPA: 3.08 / 4.00 | 2004 – 2009<br>Thesis: “Gambaran Perpustakaan dalam Cerita Harry Potter” (The Depiction of Libraries in the Harry Potter Series).</p>
+</div>
 </div>
 
-<div class="card">
-<h2>TECHNICAL SKILLS</h2>
-<p><b>Office and Collaboration:</b> Microsoft 365 (Outlook, Word, Excel, PowerPoint), Microsoft Teams, Zoom, Google Workspace</p>
-<p style="margin-top:10px;"><b>Enterprise and Records Systems:</b> Electronic Document Management System (EDMS), Business Process Management System, Total Expense Report (TER) System, Personnel Tracking System, OPAC Cataloguing</p>
-<p style="margin-top:10px;"><b>Data and Research:</b> Excel graphs and tables for executive reporting, data visualization (32-hour training), quantitative survey analysis with PLS-SEM (academic research)</p>
+<!-- MIDDLE -->
+<div>
+<div class="card hero">
+<h3 style="color:#F0D9A8;">HELLO, I'M KEMALA</h3>
+<h1>Executive Assistant & Board Secretary, <i>with 15+ years of experience.</i></h1>
+<p>15+ years in executive support, corporate governance, and records management — including 3 years as Secretary to the Board supporting the CEO, COO & CFO, and 9+ years in regulated upstream oil and gas.</p>
+<a class="btn" href="CV_Kemala_Widya_Paramita_Harvard_ATS-v2.pdf">⬇ Download CV (PDF)</a>
+<a class="btn" style="background:white;" href="https://linkedin.com/in/kemalawidyaparamita">LinkedIn →</a>
+<a class="btn" style="background:white;" href="mailto:kemala_widya@live.com">✉ Email Me</a>
 </div>
 
-<div class="card">
-<h2>PROFESSIONAL EXPERIENCE</h2>
+<div class="card" style="margin-top:14px;">
+<h3>📋 PROFESSIONAL EXPERIENCE</h3>
 
-<h3>Full-Time Family Caregiver and Professional Development <span>Jun 2023 — Present</span></h3>
-<div class="company">Independent (Career Break) | Depok, Indonesia</div>
+<div class="timeline-item"><span>JUN 2023 — PRESENT • DEPOK, INDONESIA</span><br><b>Full-Time Family Caregiver & Professional Development</b><br><span style="color:#555;">Independent (Career Break — Caregiving & Professional Development)</span>
 <ul>
-<li><b>Graduate studies:</b> Completed a Master of Management (Digital Talent Management) at Telkom University while managing full-time family caregiving responsibilities. Thesis published in the Indonesian Journal of Business Analytics (December 2025).</li>
-<li><b>National literacy project liaison, “Adikku Sayang” Book Grant Program (Down Syndrome Indonesia and NTD Publishing):</b> Served as central liaison connecting school libraries and community libraries nationwide for a book grant initiative supporting families raising children with Down syndrome. Collected, verified, and organized contact directories, shipping addresses, and demand allocations to coordinate the distribution of 1,000 grant books across Indonesia in partnership with JNE.</li>
-<li><b>Published co-author and continued upskilling (2025–2026):</b> Co-authored and published three anthology books with Uwais and Alineaku Publishers; completed a 32-hour Data Literacy and Data Visualization course (September 2026) and joined a Universitas Indonesia community service program to improve library systems at Lapas Perempuan Kelas IIA Tangerang.</li>
-</ul>
+<li><b>Graduate Studies:</b> Completed a Master of Management (Digital Talent Management) at Telkom University while managing full-time family caregiving responsibilities; quantitative PLS-SEM thesis published in the Indonesian Journal of Business Analytics (December 2025).</li>
+<li><b>National Literacy Project Liaison (“Adikku Sayang” Book Grant Program):</b> Served as central liaison for Down Syndrome Indonesia and NTD Publishing, collecting, verifying, and organizing contact directories, shipping addresses, and demand allocations to coordinate the nationwide distribution of 1,000 grant books to school and community libraries in partnership with JNE.</li>
+<li><b>Publications & Continued Upskilling (2025–2026):</b> Co-authored and published three anthology books with Uwais and Alineaku Publishers; completed a 32-hour Data Literacy and Data Visualization course (September 2026) and joined a Universitas Indonesia community service program to improve library systems at Lapas Perempuan Kelas IIA Tangerang.</li>
+</ul></div>
 
-<h3>Secretary to the Board of Directors <span>Jul 2020 — Jun 2023</span></h3>
-<div class="company">PT Metaforsa Mulia Internasional (formerly Medco Energi Mining Internasional) | Jakarta, Indonesia</div>
+<div class="timeline-item"><span>JUL 2020 — JUN 2023 • JAKARTA, INDONESIA</span><br><b>Secretary to the Board of Directors</b><br><span style="color:#555;">PT Metaforsa Mulia Internasional (formerly Medco Energi Mining Internasional)</span>
 <ul>
-<li>Managed calendars, appointments, meetings, and domestic and international travel for the CEO, COO, and CFO.</li>
-<li>Coordinated recurring Board of Directors meetings (weekly, monthly, and yearly), preparing agendas, executive presentation materials, and minutes of meeting.</li>
+<li>Managed calendars, appointments, meetings, and domestic and international travel arrangements for the CEO, COO, and CFO.</li>
+<li>Coordinated recurring Board of Directors meetings (weekly, monthly, and yearly), preparing agendas, executive presentation materials, and Minutes of Meeting.</li>
 <li>Arranged executive and team meeting logistics with external vendors, including venue selection, catering, and technical equipment.</li>
-<li>Compiled operational data into Excel graphs and tables for executive reporting and management presentations.</li>
-<li>Handled confidential incoming and outgoing corporate correspondence and kept physical and electronic filing systems in line with governance requirements.</li>
-<li>Served as the main point of contact between executives, internal departments, vendors, and external stakeholders — including acting as PIC for the three-phase employee offboarding during the closure of the PT Duta Tambang Rekayasa mining site in Nunukan — adjusting communication style to each organizational level.</li>
-<li>Managed a corporate credit card for urgent operational needs and reconciled all spending through the Total Expense Report (TER) system.</li>
-<li>Supported General Affairs operations and day-to-day corporate office administration.</li>
-</ul>
+<li>Compiled operational data into Excel-based graphs and tables for executive reporting and management presentations.</li>
+<li>Handled confidential incoming and outgoing corporate correspondence and maintained physical and electronic filing systems in line with governance requirements.</li>
+<li>Served as main liaison between executives, internal departments, vendors, and external stakeholders — including acting as PIC for the three-phase employee offboarding during the closure of the PT Duta Tambang Rekayasa mining site in Nunukan — adapting communication style across organizational levels.</li>
+<li>Managed a corporate credit card for urgent operational needs, reconciled all expenses through the Total Expense Report (TER) system, and supported General Affairs and daily office administration.</li>
+</ul></div>
 
-<h3>Well Operations Offshore Support <span>Dec 2013 — Jul 2020</span></h3>
-<div class="company">Medco E&P Natuna Ltd. (formerly ConocoPhillips Indonesia) | Jakarta, Indonesia</div>
+<div class="timeline-item"><span>DEC 2013 — JUL 2020 • JAKARTA, INDONESIA</span><br><b>Well Operations Offshore Support</b><br><span style="color:#555;">Medco E&P Natuna Ltd. (formerly ConocoPhillips Indonesia)</span>
 <ul>
-<li><b>Department Record Coordinator:</b> Maintained all Well Operations records across physical and digital media using the EDMS and corporate document standards, giving internal requesters timely and compliant access.</li>
-<li><b>Training Administrator (2016–2020):</b> Worked with HR to align individual development plans and Well Operations goals with corporate objectives, tracked offshore drilling competency and HSE certifications with zero lapses in record-keeping, and verified non-role-specific offshore requirements and dispensation approvals for offshore-bound personnel.</li>
+<li><b>Department Record Coordinator:</b> Maintained all Well Operations records across physical and digital media using the Electronic Document Management System (EDMS) and corporate document standards, ensuring timely and compliant access for internal requesters.</li>
+<li><b>Training Administrator (2016–2020):</b> Partnered with HR to align individual development plans and Well Operations goals with corporate objectives, tracked offshore drilling competency and HSE certifications with zero lapses in record-keeping, and verified non-role-specific offshore requirements and dispensation approvals for offshore-bound personnel.</li>
 <li><b>Crew Change Administrator:</b> Administered crew change schedules and operational documentation for Operational Flights, so that offshore crew members met company timing and regulatory requirements.</li>
 <li><b>COVID-19 Quarantine & Regulatory Coordinator (2020):</b> Managed quarantine controls and compliance documentation for Well Operations personnel during the COVID-19 pandemic, coordinating special work permits, travel clearances, and health protocols to keep offshore operations running smoothly.</li>
-<li><b>Administrative Assistant:</b> Provided daily administrative and logistical support across HR, IT, Finance, and Operations departments.</li>
-<li>Managed a corporate credit card for urgent operational needs and reconciled all usage through the Total Expense Report (TER) system.</li>
-<li>Carried out daily administrative and operational support in a regulated upstream oil and gas environment, following corporate Health, Safety, and Environment (HSE) standards.</li>
-</ul>
+<li><b>Administrative & Expense Support:</b> Provided daily administrative and logistical support across HR, IT, Finance, and Operations, managed a corporate credit card for urgent operational needs and reconciled all usage through the Total Expense Report (TER) system, and carried out daily support in full adherence to corporate HSE standards.</li>
+</ul></div>
 
-<h3>Business Librarian and Document Management, IT Department <span>Feb 2011 — Dec 2013</span></h3>
-<div class="company">ConocoPhillips Indonesia | Jakarta, Indonesia</div>
+<div class="timeline-item"><span>FEB 2011 — DEC 2013 • JAKARTA, INDONESIA</span><br><b>Business Librarian and Document Management, IT Department</b><br><span style="color:#555;">ConocoPhillips Indonesia</span>
 <ul>
-<li>Maintained corporate records across all media according to defined retention schedules, supporting business continuity and audit readiness.</li>
-<li>Helped develop and maintain structured filing systems that met administrative, legal, and financial compliance requirements.</li>
-<li>Coordinated directly with the company’s Central Library in Houston on technical and business book acquisitions.</li>
-<li>Contributed to the department’s targets in the company-wide Record Organization compliance campaign.</li>
-<li>Performed daily administrative and document management support in line with corporate HSE standards.</li>
-</ul>
+<li>Maintained corporate records across physical and digital media according to defined retention schedules, supporting business continuity and audit readiness.</li>
+<li>Assisted in developing and maintaining structured filing systems meeting administrative, legal, and financial compliance requirements, and contributed to departmental targets in the company-wide Record Organization compliance campaign.</li>
+<li>Coordinated directly with the Central Library in Houston on technical and business book acquisitions while performing daily document management support in line with corporate HSE standards.</li>
+</ul></div>
 
-<h3>Library Assistant <span>May 2009 — Feb 2011</span></h3>
-<div class="company">Global Jaya International School (IB Continuum School) | Tangerang Selatan, Indonesia</div>
+<div class="timeline-item"><span>MAY 2009 — FEB 2011 • TANGERANG SELATAN, INDONESIA</span><br><b>Library Assistant</b><br><span style="color:#555;">Global Jaya International School (IB Continuum School)</span>
 <ul>
-<li>Managed daily library operations, digital catalog maintenance, and resource organization in an international school environment.</li>
-<li>Worked with teachers to bring library resources into IB academic programs, supporting research and cross-curricular learning.</li>
-<li>Delivered basic information literacy and storytelling sessions for preschool and kindergarten students.</li>
-</ul>
+<li>Managed daily library operations, digital catalog maintenance, and resource organization in an IB Continuum international school environment.</li>
+<li>Collaborated with faculty to integrate library resources into IB academic programs and delivered basic information literacy and storytelling sessions for preschool and kindergarten students.</li>
+</ul></div>
 
-<h3>Solo Librarian and Media Information Staff <span>Aug 2007 — May 2009</span></h3>
-<div class="company">MaPPI FHUI, Universitas Indonesia | Depok, Indonesia</div>
+<div class="timeline-item"><span>AUG 2007 — MAY 2009 • DEPOK, INDONESIA</span><br><b>Solo Librarian and Media Information Staff</b><br><span style="color:#555;">MaPPI FHUI, Universitas Indonesia</span>
 <ul>
-<li>Independently ran a legal research library at a court-monitoring institution, providing document retrieval and research support to legal academics, researchers, and policy practitioners.</li>
-<li>Catalogued and maintained collections of legal texts, court rulings, and regulatory documents in a structured database.</li>
-<li>Developed the organization’s Online Public Access Catalogue (OPAC), improving discoverability of legal research resources for partner institutions.</li>
+<li>Independently managed a legal research library at a court-monitoring institution, cataloging legal texts, court rulings, and regulations and developing the organization’s Online Public Access Catalogue (OPAC) to improve research discoverability.</li>
 <li>Served as Managing Editor of Teropong (institutional journal), overseeing manuscript review, content editing, and distribution to partner NGOs, universities, and law libraries.</li>
-</ul>
+</ul></div>
+</div>
 </div>
 
+<!-- RIGHT -->
+<div>
 <div class="card">
-<h2>EDUCATION</h2>
-<h3>Master of Management (M.M.), Digital Talent Management <span>2022 — 2025</span></h3>
-<div class="company">Telkom University | GPA 3.17 / 4.00</div>
-<ul>
-<li>Thesis and publication: “The Effect of Workload and Physical Facility Infrastructure on the Performance of Security Personnel,” using PLS-SEM, published in the Indonesian Journal of Business Analytics (December 2025).</li>
-<li>Built skills in quantitative data analysis and evidence-based reporting by turning survey data into clear management insights and recommendations.</li>
-</ul>
-<h3>Bachelor of Humanities (S.Hum.), Library and Information Science <span>2004 — 2009</span></h3>
-<div class="company">Universitas Indonesia (UI) | GPA 3.08 / 4.00</div>
-<ul>
-<li>Thesis: “Gambaran Perpustakaan dalam Cerita Harry Potter” (The Depiction of Libraries in the Harry Potter Series), a qualitative study that built textual analysis and documentation skills.</li>
-</ul>
+<h3>📌 CORE EXECUTIVE STRENGTHS</h3>
+<p><b>Zero-Lapse Compliance:</b> 100% training & HSE certification tracking accuracy (2016–2020).<br><br>
+<b>C-Suite & Board Support:</b> Board meetings, MoM, executive travel & confidential governance.<br><br>
+<b>Systems & Reporting:</b> EDMS, TER expense reconciliation & Excel executive dashboards.<br><br>
+<b>Immediate Readiness:</b> M.M. completed; ready for full-time corporate commitment.</p>
 </div>
 
-<div class="card">
-<h2>CERTIFICATIONS, TRAINING, AND ORGANIZATIONS</h2>
-<ul>
-<li><b>Data Literacy and Data Visualization (32 hours, New Literacy Module):</b> Faculty of Humanities, Universitas Indonesia, in collaboration with KOICA and Pai Chai University | September 2026</li>
-<li><b>English Proficiency Test (EPrT):</b> Score 527 / 677 (CEFR B1) | Valid until June 2027</li>
-<li><b>Toastmasters International:</b> Sergeant-At-Arms, MedcoEnergi Chapter, District D87 | 2020 – 2021</li>
-</ul>
+<div class="card" style="margin-top:14px;">
+<h3>📚 PROJECTS & PUBLICATIONS</h3>
+<div class="project"><b>“Adikku Sayang” Book Grant — 1,000 Books (2023–2026)</b><p>National library liaison (Down Syndrome Indonesia × NTD Publishing × JNE), verifying contacts, demand & nationwide shipping.</p></div>
+<div class="project"><b>Published Thesis (PLS-SEM) — Dec 2025</b><p>“The Effect of Workload and Physical Facility Infrastructure on the Performance of Security Personnel” — Indonesian Journal of Business Analytics.</p></div>
+<div class="project"><b>UI Community Service & Books — 6,000 Vol.</b><p>Library system optimization team with FHUI & FIB UI at Lapas Perempuan Kelas IIA Tangerang; co-author of 3 published anthology books.</p></div>
 </div>
 
-<div class="card">
-<h2>COMMUNITY SERVICE</h2>
-<ul>
-<li><b>Universitas Indonesia Community Service Program, 2026 – Present:</b> Team member in a program to improve the library at Lapas Perempuan Kelas IIA Tangerang (about 6,000 books, currently managed manually), working with faculty from FHUI and FIB UI on library assessment and planning for a basic collection and circulation system.</li>
-<li><b>“Adikku Sayang” Book Grant Program (2025–2026):</b> Volunteer national liaison connecting school and community libraries across Indonesia with Down Syndrome Indonesia, NTD Publishing, and JNE for the distribution of 1,000 grant books.</li>
-</ul>
+<div class="card" style="margin-top:14px;">
+<h3>🛠 SYSTEMS & CORE SKILLS</h3>
+<span class="tag">EDMS</span><span class="tag">TER Expense System</span><span class="tag">Board Meetings & MoM</span><span class="tag">C-Suite Travel</span><span class="tag">Excel & Pivot</span><span class="tag">Crew Change Logistics</span><span class="tag">HSE Compliance Tracking</span><span class="tag">Microsoft 365 & Teams</span><span class="tag">OPAC Cataloguing</span><span class="tag">PLS-SEM</span>
+<p style="margin-top:10px;"><b>Certifications:</b> Data Literacy & Data Visualization (32 hours, FIB UI × KOICA × Pai Chai University, Sep 2026) | English Proficiency Test (EPrT): Score 527 / 677 (CEFR B1, valid until Jun 2027).<br><br><b>Languages:</b> Bahasa Indonesia (Native) | English (Intermediate / Professional Working Proficiency, CEFR B1).</p>
 </div>
 
-<div class="card">
-<h2>LANGUAGES</h2>
-<p><b>Bahasa Indonesia</b> (Native) &nbsp;|&nbsp; <b>English</b> (Intermediate, CEFR B1)</p>
-<h2 style="margin-top:20px;">REFERENCES</h2>
-<p>Desy Natalia — CFO, PT Metaforsa Mulia Internasional<br>
-Septian Fauzi — Legal Counsel, Asian Bulk Logistics<br>
-Arie Septiantoro — Senior Manager Wells Operations Support, PT Medco E&P Indonesia<br>
-<span style="font-family:Arial,sans-serif;font-size:12px;color:#777;">Contact details available on request.</span></p>
+<div class="card" style="margin-top:14px;">
+<h3>🌿 LEADERSHIP & COMMUNITY SERVICE</h3>
+<p><b>Universitas Indonesia Community Service Program (2026 — Present):</b> Collaborating with FHUI and FIB UI faculty to assess and plan a basic cataloging and circulation system for approximately 6,000 manually managed books at Lapas Perempuan Kelas IIA Tangerang.<br><br>
+<b>Toastmasters International — MedcoEnergi Chapter, District D87 (2020 — 2021):</b> Served as Sergeant-At-Arms, coordinating meeting logistics, venue readiness, and club assets.</p>
 </div>
 
+<div class="card focus" style="margin-top:14px;">
+<h3 style="color:#F0D9A8;">⏱ FOCUS — WORK RHYTHM</h3>
+<div class="timer">25 : 00</div>
+<small>25 minutes focus, 5 minutes to breathe.<br>The rhythm that got my thesis done.</small>
 </div>
-<div class="footer">© 2026 Kemala Widya Paramita, S.Hum., M.M. • Depok, Indonesia • Synced with CV ATS Updated v3</div>
+
+<div class="card" style="margin-top:14px;">
+<h3>REFERENCES</h3>
+<p>Desy Natalia — CFO, PT Metaforsa Mulia Internasional<br>Septian Fauzi — Legal Counsel, Asian Bulk Logistics<br>Arie Septiantoro — Senior Manager Wells Operations Support, PT Medco E&P Indonesia<br><span style="font-family:Arial,sans-serif;font-size:12px;color:#777;">Contact details available on request — as listed in full CV.</span></p>
+</div>
+</div>
+</div>
+
+<div class="footer">© 2026 Kemala Widya Paramita, S.Hum., M.M. • Depok, Indonesia • Synced with CV_Kemala_Widya_Paramita_Harvard_ATS-v2</div>
 </body>
 </html>
